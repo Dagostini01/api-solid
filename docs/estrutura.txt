@@ -1,0 +1,16 @@
+# Estrutura do projeto:
+- npm init -y (pasta package.json)
+- npm i typescript @types/node tsx tsup -D (TSUP PARA BUILD EM PROD)
+- npx tsc --init (pasta tsconfig)
+
+# Fastify
+- npm i fastify
+
+# .env
+npm i dotenv
+
+# .zod
+npm i zod
+
+# executar o projeto
+npm run dev

@@ -1,0 +1,9 @@
+-npm i vitest vite-tsconfig-paths -D //ele entende os "@"
+-npm i @vitest/coverage-v8 -D //para saber quanto de codigo foi testado
+na primeira etapa realizamos testes unitarios (testes isolados, nao dependem de outros testes)
+esses testes sao feitos em cima de cada funcao isoladamente (unitarios) e nao acessam o banco de dados e nesse caso utilizamos o InMemoryUsersRepository para simular o banco de dados.
+
+utilizamos o coverage para saber quanto de codigo foi testado.
+o coverage e um numero entre 0 e 100 que indica a porcentagem de codigo que foi testado.
+
+Vitest ui para ver os testes em detalhes e ver quais testes estao falhando.

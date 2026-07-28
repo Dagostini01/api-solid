@@ -1,0 +1,20 @@
+# Como faço a criação de um post com fastify e o prisma Client
+
+1 - Na instancia do fastify importamos a funcao post. Nessa funcao teremos 2 parametros:
+    - Nome da rota 'users'
+    - Arrow function com o request, reply () => {}
+
+2 - Precisamos montar um esquema do body com validação via zod para afunilar as informações do post do usuario
+    - Tipamos as informações/body da requisição (olhar no prisma a estrutura da tabela) com o zod
+    - o nome da variavel que armazena sempre vem de BodySchema
+
+3 - Precisamos validar se as informações da variavel BodySchema esta batendo com o payload da requisição do usuario:
+    - Parse da variavel com o body da requisição
+    - Faze uma desestruturação dos dados validados
+
+4 - Salavar os dados com o Prisma Client no BD
+    - Como vamos salvar algo, precisa ser assincrono e esperarmos algo.
+    - Verificar se a arrow funtion esta async e com o await chamar o Prisma Client para salvar os dados na tabela
+
+5 - Retornar com o reply:
+    - Fazer o status do post (201, 400, 500)

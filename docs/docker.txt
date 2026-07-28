@@ -1,0 +1,23 @@
+docker hub => repo de imagens no docker
+imagens sao scripts pré configurados para executar serviços/aplicações
+
+- comando que criou o BD postgres no docker:
+docker run --name api-solid-pg -e POSTGRESQL_USERNAME=docker -e POSTGRESQL_PASSWORD=docker -e POSTGRESQL_DATABASE=apisolid -p 5432:5432 bitnami/postgresql
+-e é uma var de ambiente
+-p é a porta do docker refletindo na porta local
+
+- docker ps (mostra os containers rodando)
+- docker ps -a (mostra todos containers)
+- docker start api-solid-pg
+- docker rm api-solid-pg
+
+---------------------------------------------------------
+
+Docker Compose - Uma ferramenta de gerenciamento de containers que faz parte do Docker
+
+comando: docker compose up -d
+sobe as aplicacoes
+
+comando: docker compose stop (para o container)
+
+comando: docker compose down (deleta tudo)

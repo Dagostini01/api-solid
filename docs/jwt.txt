@@ -1,0 +1,34 @@
+JWT (JSON Web Token)
+
+Usuario faz login, envia email e senha para o backend, backend valida e retorna um token JWT nao modificavel e stateless (nao armazena nada no servidor)
+
+Back-end: Quando vai criar o token ele usa uma palavra chave (string)
+
+Palavra-chave: "uma string aleatoria" ex: fsedgfrfgsdgvr58gdfxjvh128hvh
+
+E-mail/senha -> header.payload.signature (essa palavra chave é usada para criar o token)
+
+Como é criado o token:
+
+1. header: {
+  alg: "HS256",
+  typ: "JWT"
+}
+
+2. payload: {
+  sub: "1234567890",
+  name: "John Doe",
+  email: "john.doe@example.com"
+}
+
+3. signature: "uma string aleatoria" ex: fsedgfrfgsdgvr58gdfxjvh128hvh
+signature = hash(header + payload + palavra-chave)
+
+Como o token é validade no backend:
+
+1. O backend recebe o token
+2. O backend extrai o header, payload e signature
+3. O backend verifica se a signature é valida
+4. O backend verifica se o payload é valido
+5. O backend verifica se o header é valido
+6. O backend retorna o payload

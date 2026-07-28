@@ -1,0 +1,1 @@
+## Vai começar uma nova rota? Sempre iniciar com o use-case com a class

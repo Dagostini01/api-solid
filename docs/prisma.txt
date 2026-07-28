@@ -1,0 +1,30 @@
+Prisma ORM
+- npm i prisma -D (instalar o prisma - esta em dev sem acesso ao BD)
+- npx prisma init (inicia o prisma para conexao com o BD e gera a pasta prisma/schema.prisma)
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  @@map("users")
+}
+
+model = tabela no BD *nome sempre no singular*
+@id = define um id no campo
+@default(uuid()) = padroniza o tipo do id
+@@map("users") = muda o nome da tabela no BD
+ @@ = modifica tabela como um todo
+ @ = modifica a linha
+@unique = algo unico
+
+- npm i @prisma/client (acesso ao BD) Prisma Client Uma biblioteca de acesso ao banco de dados gerada automaticamente a partir do schema do Prisma
+
+- npx prisma generate (cria de forma automatizada as tipagens, cria a integracao do ts para que o codigo entenda que existe as tabelas para serem criadas)
+
+- npx prisma migrate dev (ele vai no schema do prisma e gera oque nao foi gerado)
+
+- npx prisma studio (url do bd)
+
+-----------------------------------------------------
+
+Campos no schema.prisma com a tipagem azul salvam no BD, campos de relacionamento sempre camelCase por conta do ts e nao salvam no BD

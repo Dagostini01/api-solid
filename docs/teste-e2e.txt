@@ -1,0 +1,31 @@
+Para testes e2e, precisamos criar um ambiente de teste isolado para cada teste.
+Para isso, vamos usar o Prisma Test Environment.
+
+O Prisma Test Environment é um ambiente de teste isolado para cada teste.
+Ele cria um schema temporário para cada teste e depois remove o schema após o teste.
+
+Para criar um schema temporário, vamos usar o Prisma Client.
+
+O Prisma Client é um cliente para o Prisma ORM.
+Ele é usado para criar e manipular o banco de dados.
+
+Para criar um schema temporário, vamos usar o Prisma Client.
+
+Supertest é um cliente HTTP para testes.
+Ele é usado para fazer requisições HTTP para o servidor.
+
+Para fazer requisições HTTP para o servidor, vamos usar o Supertest.
+
+Para criar um schema temporário, vamos usar o Prisma Client.
+
+Para fazer requisições HTTP para o servidor, vamos usar o Supertest.
+
+Para criar um schema temporário, vamos usar o Prisma Client.
+
+------------------------------------------------------------------------
+
+Diferença entre unit e e2e:
+- Unit: Testes unitários são testes que testam uma única função ou classe.
+Exemplo: Teste de uma função que cria um usuário.
+- E2E: Testes end to end são testes que testam o sistema como um todo.
+Exemplo: Teste de um fluxo de cadastro de usuário.
